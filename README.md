@@ -1,8 +1,8 @@
 # LLM-as-a-Judge — évaluation automatisée d'agents conversationnels
 
-**Projet de fin d'année — M1 Intelligence Artificielle (DIT)** · Nafissatou Césaltina LY
+**Projet de fin d'année — M1 Intelligence Artificielle (DIT)**
 
-Un LLM « juge » compare deux réponses à une même conversation, désigne la meilleure et justifie
+Un LLM juge compare deux réponses à une même conversation, désigne la meilleure et justifie
 son choix en JSON. Le système mesure la fiabilité de ce juge face à des experts humains, sa
 sensibilité à l'ordre des réponses (biais de position), son coût, et analyse ses désaccords
 avec les humains.
@@ -96,7 +96,7 @@ streamlit run app/streamlit_app.py         # démo
 
 ## Limites
 
-- Le quota journalier gratuit de Groq a interrompu une partie des appels : E2 n'a que 13 items.
+- Le quota journalier gratuit de Groq.
 - MT-Bench date de 2023 et est uniquement en anglais.
 - Les votes humains sont peu nombreux par item et parfois partagés.
 - Certaines réponses de référence de MT-Bench (rédigées par GPT-4) sont fausses.
