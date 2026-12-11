@@ -1,0 +1,13 @@
+{
+ "e3_mcnemar": {
+  "config_a": "groq_gptoss20b/mtbench",
+  "config_b": "groq_gptoss120b/mtbench",
+  "n_common": 29,
+  "a_right_b_wrong": 1,
+  "b_right_a_wrong": 2,
+  "mcnemar_p": 1.0
+ },
+ "e2_human_human_S2": 0.9375,
+ "e2_items": 13,
+ "e3_items": 29
+}

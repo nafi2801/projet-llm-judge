@@ -1,0 +1,10 @@
+sample_path: data/processed/sample.jsonl
+use_reference: true
+orders: [AB, BA]
+main_run: groq_gptoss20b/mtbench
+
+runs:
+  - {judge: groq_gptoss20b,  prompt: mtbench, n_items: 120}   # E1
+  - {judge: groq_gptoss20b,  prompt: minimal, n_items: 60}    # E2
+  - {judge: groq_gptoss20b,  prompt: rubric,  n_items: 60}    # E2
+  - {judge: groq_gptoss120b, prompt: mtbench, n_items: 30}    # E3

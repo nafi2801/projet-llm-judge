@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmjudge"
+version = "1.0.0"
+description = "Système d'évaluation automatisée d'agents conversationnels par LLM-as-a-Judge (MT-Bench)"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.30", "datasets>=2.18", "pandas>=2.0", "numpy", "scipy", "scikit-learn",
+  "matplotlib", "pyyaml", "tqdm", "python-dotenv", "streamlit>=1.35",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

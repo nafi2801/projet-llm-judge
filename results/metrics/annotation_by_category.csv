@@ -1,0 +1,9 @@
+category,CORR,HUM,INSTR,POS,SUBJ,TIE
+coding,0,1,0,1,0,1
+extraction,0,0,0,1,0,1
+humanities,1,0,0,1,1,2
+math,2,0,0,3,0,4
+reasoning,3,0,0,1,0,0
+roleplay,5,0,2,5,0,6
+stem,1,1,0,2,0,2
+writing,0,1,1,2,1,2

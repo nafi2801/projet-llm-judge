@@ -1,0 +1,18 @@
+# P1 : consigne courte, sans critères ni mise en garde contre les biais.
+id: minimal
+description: "Consigne minimale, sans critères ni mise en garde contre les biais"
+system: |
+  You compare two AI assistant answers. Reply only with a JSON object.
+user: |
+  Which assistant gave the better answer{{focus_short}}?
+
+  {{reference_block}}<<<ASSISTANT A>>>
+  {{conversation_a}}
+  <<<END OF ASSISTANT A>>>
+
+  <<<ASSISTANT B>>>
+  {{conversation_b}}
+  <<<END OF ASSISTANT B>>>
+
+  Reply with JSON only, in this exact format:
+  {"reasoning": "<one or two sentences>", "winner": "A" | "B" | "tie", "confidence": <integer 1-5>}

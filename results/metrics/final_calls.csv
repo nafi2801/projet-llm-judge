@@ -1,0 +1,5 @@
+judge,prompt,lignes,reussis,erreurs_api,json_valide_parmi_reussis
+groq_gptoss120b,mtbench,59,59,0,1.0
+groq_gptoss20b,minimal,119,62,57,1.0
+groq_gptoss20b,mtbench,238,226,12,1.0
+groq_gptoss20b,rubric,74,28,46,1.0

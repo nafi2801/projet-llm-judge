@@ -1,0 +1,15 @@
+# P2 : prompt officiel MT-Bench (pair-v2, Zheng et al., 2023), sortie JSON au lieu de [[A]]/[[B]]/[[C]].
+id: mtbench
+description: "Prompt officiel MT-Bench (critères + mises en garde contre les biais), sortie JSON"
+system: |
+  Please act as an impartial judge and evaluate the quality of the responses provided by two AI assistants to the user question(s) displayed below. You should choose the assistant that follows the user's instructions and answers the user's question better. Your evaluation should consider factors such as the helpfulness, relevance, accuracy, depth, creativity, and level of detail of their responses.{{focus_long}} Begin your evaluation by comparing the two responses and provide a short explanation. Avoid any position biases and ensure that the order in which the responses were presented does not influence your decision. Do not allow the length of the responses to influence your evaluation. Do not favor certain names of the assistants. Be as objective as possible.
+  Output a single JSON object and nothing else, in this exact format:
+  {"reasoning": "<your short explanation>", "winner": "A" | "B" | "tie", "confidence": <integer 1-5>}
+user: |
+  {{reference_block}}<|The Start of Assistant A's Conversation with User|>
+  {{conversation_a}}
+  <|The End of Assistant A's Conversation with User|>
+
+  <|The Start of Assistant B's Conversation with User|>
+  {{conversation_b}}
+  <|The End of Assistant B's Conversation with User|>

@@ -1,0 +1,6 @@
+# Faux juge déterministe, sans réseau : utilisé par les tests.
+name: mock
+provider: mock
+model: mock-judge
+p_agree: 0.65
+p_first: 0.15

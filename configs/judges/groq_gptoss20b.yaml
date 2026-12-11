@@ -1,0 +1,13 @@
+name: groq_gptoss20b
+provider: openai_compat
+model: openai/gpt-oss-20b
+base_url: https://api.groq.com/openai/v1
+api_key_env: GROQ_API_KEY
+temperature: 0.0
+max_tokens: 2000
+seed: 42
+json_mode: true
+rpm: 3            # free tier : limité en tokens/minute
+workers: 1
+extra_body:
+  reasoning_effort: low
